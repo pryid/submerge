@@ -2,6 +2,7 @@
 name = "submerge"
 version = "0.0.0"
 description = "HTTP subscription merger"
+license = "0BSD"
 requires-python = ">=3.12"
 dependencies = ["qrcode==8.2"]
 
